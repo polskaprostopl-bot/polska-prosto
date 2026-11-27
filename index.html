@@ -81,3 +81,370 @@
       font-weight: 600;
     }
 
+        .hero {
+      padding: 100px 0 90px;
+      background:
+        radial-gradient(circle at 85% 25%, #ffe5e9 0, transparent 24%),
+        linear-gradient(180deg, #fff 10%, #fff8f9 100%);
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: #ffe8ec;
+      color: #c8102e;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(48px, 8vw, 82px);
+      letter-spacing: -3px;
+      line-height: 0.98;
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      color: #dc143c;
+    }
+
+    .hero p {
+      max-width: 690px;
+      font-size: 20px;
+      color: #596273;
+      margin-bottom: 32px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 21px;
+      border-radius: 10px;
+      font-weight: 700;
+    }
+
+    .button.primary {
+      background: #dc143c;
+      color: white;
+    }
+
+    .button.secondary {
+      border: 1px solid #dcdfe5;
+      background: white;
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-label {
+      color: #dc143c;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 38px;
+      letter-spacing: -1.3px;
+      margin-bottom: 14px;
+    }
+
+    .section-intro {
+      color: #667085;
+      max-width: 650px;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      border: 1px solid #e8eaf0;
+      border-radius: 16px;
+      padding: 26px;
+            background: white;
+    }
+
+    .icon {
+      font-size: 28px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: #667085;
+      font-size: 15px;
+    }
+
+    .feature {
+      background: #131825;
+      color: white;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 65px;
+    }
+
+    .feature h2 {
+      font-size: 45px;
+      line-height: 1.1;
+    }
+
+    .feature p {
+      color: #c5cad4;
+      margin: 18px 0 26px;
+    }
+
+    .stat {
+      background: #1d2332;
+      border: 1px solid #303748;
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .stat strong {
+      color: #ff4465;
+      display: block;
+      font-size: 68px;
+    }
+
+    .stat span {
+      color: #d4d8e0;
+      display: block;
+      margin-top: 14px;
+    }
+
+    .about {
+      background: #f8f9fb;
+    }
+
+    .about-box {
+      max-width: 760px;
+    }
+
+    .about-box p {
+      margin-top: 16px;
+      color: #596273;
+      font-size: 17px;
+    }
+
+    footer {
+      border-top: 1px solid #e7e9ed;
+      padding: 35px 0;
+      color: #727987;
+      font-size: 14px;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 800px) {
+      .nav-links a:not(.language) {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 70px;
+      }
+
+      .cards,
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+  <header>
+  <div class="container">
+    <nav>
+      <a href="#" class="brand">Polska <span>Prosto</span> 🇵🇱</a>
+
+      <div class="nav-links">
+        <a href="#start">Start Here</a>
+        <a href="#b1">Polish B1</a>
+        <a href="#about">About</a>
+        <a href="#" class="language">🇬🇧 EN</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="eyebrow">🇵🇱 LIFE IN POLAND, MADE EASIER</div>
+
+        <h1>
+          Poland.<br>
+          Made <span>simple.</span>
+        </h1>
+
+        <p>
+          Practical, honest guides to Polish language, culture and everyday life,
+          created from real experience living in Poland.
+        </p>
+
+        <div class="buttons">
+          <a href="#start" class="button primary">Start here →</a>
+          <a href="#b1" class="button secondary">My Polish B1 journey</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="container">
+
+      <div class="section-label">Explore Polska Prosto</div>
+      <h2>What do you need help with?</h2>
+
+      <p class="section-intro">
+        From your first weeks in Poland to learning the language and understanding
+        everyday life, start with the topic that matters to you.
+      </p>
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="icon">🏠</div>
+          <h3>New to Poland</h3>
+          <p>Practical starting points for getting settled and understanding everyday life in Poland
+                      </p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🗣️</div>
+          <h3>Learn Polish</h3>
+          <p>Simple learning strategies, resources and lessons from studying Polish as a foreigner.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🎓</div>
+          <h3>Polish B1</h3>
+          <p>Study strategy, exam preparation and the approach I used to pass the Polish B1 exam.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🇮🇳</div>
+          <h3>Indians in Poland</h3>
+          <p>Poland through an Indian perspective: differences, practical tips and things worth knowing.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🇵🇱</div>
+          <h3>Life & Culture</h3>
+          <p>Polish customs, social life, everyday habits and the little things that make Poland Poland.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🧭</div>
+          <h3>Practical Poland</h3>
+          <p>Useful guides to transport, daily costs, services and navigating life more confidently.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+    <section class="feature" id="b1">
+    <div class="container">
+      <div class="feature-grid">
+
+        <div>
+          <div class="section-label">My Polish journey</div>
+          <h2>From focused study to passing Polish B1.</h2>
+
+          <p>
+            I recently passed the Polish B1 exam after around 1.5 months of focused preparation.
+            Polska Prosto will document the strategies, resources and lessons that helped me prepare efficiently.
+          </p>
+
+          <a href="#" class="button primary">B1 guide coming soon</a>
+        </div>
+
+        <div class="stat">
+          <strong>1.5</strong>
+          <span>months of focused B1 preparation</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+    <section class="about" id="about">
+    <div class="container">
+      <div class="about-box">
+
+        <div class="section-label">Why Polska Prosto?</div>
+        <h2>Built from experience, not from a textbook.</h2>
+
+        <p>
+          Living in another country becomes much easier once someone explains
+          the things that aren't obvious.
+        </p>
+
+        <p>
+          Polska Prosto exists to make Poland easier to understand for foreigners,
+          whether you're learning Polish, adapting to the culture or simply trying
+          to figure out everyday life.
+        </p>
+
+        <p>The goal is simple: useful information, explained simply.</p>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-row">
+
+    <div>
+      <strong>Polska Prosto 🇵🇱</strong><br>
+      Poland made simple.
+    </div>
+
+    <div>© 2026 Polska Prosto</div>
+
+  </div>
+</footer>
+
+</body>
+</html>
+      
+
